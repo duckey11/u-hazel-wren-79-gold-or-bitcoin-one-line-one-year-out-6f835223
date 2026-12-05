@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "Gold: central banks bought 675 tonnes this year while Bitcoin "
-    "lost $3.8B to liquidations \u2014 gold pays nothing, but its "
+    "lost $3.8B to liquidations \u2014 gold pays nothing, yet its "
     "buyers never sell."
 )
 

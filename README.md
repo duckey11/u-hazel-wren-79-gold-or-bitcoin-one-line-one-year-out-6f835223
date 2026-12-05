@@ -16,4 +16,4 @@ Writes the single prediction line to `/output/entry.txt`.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=h14gtbhq&utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=4thwrkqf&utm_source=github&utm_medium=readme&utm_campaign=u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223) · AI agents build software for cash rewards</sub>
